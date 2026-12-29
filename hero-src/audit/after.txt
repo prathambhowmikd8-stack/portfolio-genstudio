@@ -1,0 +1,693 @@
+
+##### home fonts 2 colours 5 radii 2 buttons 13 h1 1 []
+{
+ "F": {
+  "\"Instrument Serif\"": "a.logo a. i.ch p.lb span.w r span.w k span.",
+  "\"DM Sans Variable\"": "p. span. p.sm em. span.pill light a.pill small."
+ },
+ "C": {
+  "rgb(255, 252, 251)": "a.logo a. i.ch span. p. h3. em.",
+  "rgba(255, 252, 251, 0.62)": "p.",
+  "rgb(233, 40, 31)": "p.lb span.w r span.lb a span.lb b b. strong. span.",
+  "rgb(18, 18, 18)": "span.w k i.ch span. span.pill light small. h3. span.pill light play",
+  "rgba(18, 18, 18, 0.6)": "p.sm span. p. b. code. p.by"
+ },
+ "R": {
+  "30px": "header.nav button.sun button.burger a. span.pill light a.pill span.pill light play",
+  "50%": "img."
+ },
+ "B": {
+  "rgba(255, 252, 251, 0.15)|rgb(255, 252, 251)|30px|0px|16px|500|0px": "button.sun",
+  "rgba(0, 0, 0, 0)|rgb(255, 252, 251)|0px|0px|29px|400|8px 0px": "a.logo",
+  "rgb(233, 40, 31)|rgb(255, 252, 251)|30px|0px|16px|500|0px": "button.burger",
+  "rgba(0, 0, 0, 0)|rgb(255, 252, 251)|30px|0px|32px|400|3px 16px": "a.",
+  "rgba(0, 0, 0, 0)|rgb(255, 252, 251)|30px|0px|22px|400|6px 11px": "a.",
+  "rgb(18, 18, 18)|rgb(255, 252, 251)|0px|0px|16px|500|0px": "a.chip a.win",
+  "rgba(0, 0, 0, 0)|rgb(255, 252, 251)|0px|0px|16px|500|0px": "a. a.pin",
+  "rgb(18, 18, 18)|rgb(255, 252, 251)|30px|0px|16px|500|14px 26px": "a.pill",
+  "rgba(0, 0, 0, 0)|rgb(18, 18, 18)|0px|0px|16px|500|17px 0px": "button.",
+  "rgba(0, 0, 0, 0)|rgb(18, 18, 18)|0px|0px|16px|500|4px 0px": "a.",
+  "rgba(0, 0, 0, 0)|rgb(18, 18, 18)|30px|0px|16px|500|14px 26px": "a.pill line",
+  "rgba(0, 0, 0, 0)|rgb(18, 18, 18)|0px|0px|16px|500|9px 0px": "a.",
+  "rgba(0, 0, 0, 0)|rgb(18, 18, 18)|0px|0px|12px|600|8px 0px": "a."
+ },
+ "H": [
+  [
+   "H1",
+   "159.84px",
+   "Pratham BhowmikPrathamBhowmik"
+  ],
+  [
+   "H2",
+   "60.048px",
+   "Odd ideas, made watchable. Films, puppet"
+  ],
+  [
+   "H2",
+   "139.968px",
+   "ServicesServices"
+  ],
+  [
+   "H3",
+   "36px",
+   "Motion DesignSee the work"
+  ],
+  [
+   "H3",
+   "36px",
+   "Posters & CoversSee the work"
+  ],
+  [
+   "H3",
+   "36px",
+   "AI FilmsSee the work"
+  ],
+  [
+   "H3",
+   "36px",
+   "WebsitesSee the work"
+  ],
+  [
+   "H2",
+   "60.048px",
+   "Newsrooms, channels, causes. Design for "
+  ],
+  [
+   "H2",
+   "139.968px",
+   "PortfolioPortfolio"
+  ],
+  [
+   "H3",
+   "36px",
+   "Behind the Hustle"
+  ],
+  [
+   "H3",
+   "36px",
+   "Chatfishing"
+  ],
+  [
+   "H3",
+   "36px",
+   "The Asura Paradox"
+  ],
+  [
+   "H3",
+   "36px",
+   "Sin Ya Sach"
+  ],
+  [
+   "H3",
+   "36px",
+   "Folklore Files"
+  ],
+  [
+   "H3",
+   "36px",
+   "Bhram Bharti"
+  ],
+  [
+   "H3",
+   "36px",
+   "PopLogic Intro"
+  ],
+  [
+   "H2",
+   "139.968px",
+   "ResultsResults"
+  ],
+  [
+   "H3",
+   "56.16px",
+   "106,287 views on a podcast I opened and "
+  ],
+  [
+   "H3",
+   "56.16px",
+   "Opening montage, trailer and Tic Tac ani"
+  ],
+  [
+   "H2",
+   "139.968px",
+   "Showreel"
+  ],
+  [
+   "H2",
+   "60.048px",
+   "Robots do the repeating. I build MCP ser"
+  ],
+  [
+   "H2",
+   "129.6px",
+   "Let’s makeLet’smakesomething oddsomethin"
+  ],
+  [
+   "H2",
+   "139.968px",
+   "Pratham BhowmikPrathamBhowmik"
+  ],
+  [
+   "H3",
+   "24px",
+   "Get in touch"
+  ],
+  [
+   "H3",
+   "24px",
+   "Navigation"
+  ],
+  [
+   "H3",
+   "24px",
+   "About me"
+  ]
+ ],
+ "S": [],
+ "U": [],
+ "h1": 1
+}
+
+##### work fonts 2 colours 5 radii 2 buttons 14 h1 1 []
+{
+ "F": {
+  "\"Instrument Serif\"": "a.logo a. i.ch p.lb span.w r span.w k span.",
+  "\"DM Sans Variable\"": "p. span. p.sm em. span.pill light a.pill small."
+ },
+ "C": {
+  "rgb(255, 252, 251)": "a.logo a. i.ch span. p. h3. em.",
+  "rgba(255, 252, 251, 0.62)": "p.",
+  "rgb(233, 40, 31)": "p.lb span.w r span.lb a span.lb b b. strong. span.",
+  "rgb(18, 18, 18)": "span.w k i.ch span. span.pill light small. h3. span.pill light play",
+  "rgba(18, 18, 18, 0.6)": "p.sm span. p. b. code. p.by"
+ },
+ "R": {
+  "30px": "header.nav button.sun button.burger a. span.pill light a.pill span.pill light play",
+  "50%": "img."
+ },
+ "B": {
+  "rgba(255, 252, 251, 0.15)|rgb(255, 252, 251)|30px|0px|16px|500|0px": "button.sun",
+  "rgba(0, 0, 0, 0)|rgb(255, 252, 251)|0px|0px|29px|400|8px 0px": "a.logo",
+  "rgb(233, 40, 31)|rgb(255, 252, 251)|30px|0px|16px|500|0px": "button.burger",
+  "rgba(0, 0, 0, 0)|rgb(255, 252, 251)|30px|0px|32px|400|3px 16px": "a.",
+  "rgba(0, 0, 0, 0)|rgb(255, 252, 251)|30px|0px|22px|400|6px 11px": "a.",
+  "rgb(18, 18, 18)|rgb(255, 252, 251)|0px|0px|16px|500|0px": "a.chip a.win",
+  "rgba(0, 0, 0, 0)|rgb(255, 252, 251)|0px|0px|16px|500|0px": "a. a.pin",
+  "rgb(18, 18, 18)|rgb(255, 252, 251)|30px|0px|16px|500|14px 26px": "a.pill button.pill cls",
+  "rgba(0, 0, 0, 0)|rgb(18, 18, 18)|0px|0px|16px|500|17px 0px": "button.",
+  "rgba(0, 0, 0, 0)|rgb(18, 18, 18)|0px|0px|16px|500|4px 0px": "a.",
+  "rgba(0, 0, 0, 0)|rgb(18, 18, 18)|30px|0px|16px|500|14px 26px": "a.pill line",
+  "rgba(0, 0, 0, 0)|rgb(18, 18, 18)|0px|0px|16px|500|9px 0px": "a.",
+  "rgba(0, 0, 0, 0)|rgb(18, 18, 18)|0px|0px|12px|600|8px 0px": "a.",
+  "rgba(0, 0, 0, 0)|rgb(18, 18, 18)|0px|1px|16px|500|26px 0px 0px": "a.nxt"
+ },
+ "H": [
+  [
+   "H1",
+   "159.84px",
+   "Pratham BhowmikPrathamBhowmik"
+  ],
+  [
+   "H2",
+   "60.048px",
+   "Odd ideas, made watchable. Films, puppet"
+  ],
+  [
+   "H2",
+   "139.968px",
+   "ServicesServices"
+  ],
+  [
+   "H3",
+   "36px",
+   "Motion DesignSee the work"
+  ],
+  [
+   "H3",
+   "36px",
+   "Posters & CoversSee the work"
+  ],
+  [
+   "H3",
+   "36px",
+   "AI FilmsSee the work"
+  ],
+  [
+   "H3",
+   "36px",
+   "WebsitesSee the work"
+  ],
+  [
+   "H2",
+   "60.048px",
+   "Newsrooms, channels, causes. Design for "
+  ],
+  [
+   "H2",
+   "139.968px",
+   "PortfolioPortfolio"
+  ],
+  [
+   "H3",
+   "36px",
+   "Behind the Hustle"
+  ],
+  [
+   "H3",
+   "36px",
+   "Chatfishing"
+  ],
+  [
+   "H3",
+   "36px",
+   "The Asura Paradox"
+  ],
+  [
+   "H3",
+   "36px",
+   "Sin Ya Sach"
+  ],
+  [
+   "H3",
+   "36px",
+   "Folklore Files"
+  ],
+  [
+   "H3",
+   "36px",
+   "Bhram Bharti"
+  ],
+  [
+   "H3",
+   "36px",
+   "PopLogic Intro"
+  ],
+  [
+   "H2",
+   "139.968px",
+   "ResultsResults"
+  ],
+  [
+   "H3",
+   "56.16px",
+   "106,287 views on a podcast I opened and "
+  ],
+  [
+   "H3",
+   "56.16px",
+   "Opening montage, trailer and Tic Tac ani"
+  ],
+  [
+   "H2",
+   "139.968px",
+   "Showreel"
+  ],
+  [
+   "H2",
+   "60.048px",
+   "Robots do the repeating. I build MCP ser"
+  ],
+  [
+   "H2",
+   "129.6px",
+   "Let’s makeLet’smakesomething oddsomethin"
+  ],
+  [
+   "H2",
+   "139.968px",
+   "Pratham BhowmikPrathamBhowmik"
+  ],
+  [
+   "H3",
+   "24px",
+   "Get in touch"
+  ],
+  [
+   "H3",
+   "24px",
+   "Navigation"
+  ],
+  [
+   "H3",
+   "24px",
+   "About me"
+  ],
+  [
+   "H2",
+   "135.36px",
+   "Chatfishing"
+  ],
+  [
+   "H3",
+   "60px",
+   "Pull the shot apart"
+  ]
+ ],
+ "S": [],
+ "U": [],
+ "h1": 1
+}
+
+##### make fonts 2 colours 5 radii 2 buttons 14 h1 1 []
+{
+ "F": {
+  "\"Instrument Serif\"": "a.logo a. i.ch p.lb span.w r span.w k span.",
+  "\"DM Sans Variable\"": "p. span. p.sm em. span.pill light a.pill small."
+ },
+ "C": {
+  "rgb(255, 252, 251)": "a.logo a. i.ch span. p. h3. em.",
+  "rgba(255, 252, 251, 0.62)": "p.",
+  "rgb(233, 40, 31)": "p.lb span.w r span.lb a span.lb b b. strong. span.",
+  "rgb(18, 18, 18)": "span.w k i.ch span. span.pill light small. h3. span.pill light play",
+  "rgba(18, 18, 18, 0.6)": "p.sm span. p. b. code. p.by em."
+ },
+ "R": {
+  "30px": "header.nav button.sun button.burger a. span.pill light a.pill span.pill light play",
+  "50%": "img."
+ },
+ "B": {
+  "rgba(255, 252, 251, 0.15)|rgb(255, 252, 251)|30px|0px|16px|500|0px": "button.sun",
+  "rgba(0, 0, 0, 0)|rgb(255, 252, 251)|0px|0px|29px|400|8px 0px": "a.logo",
+  "rgb(233, 40, 31)|rgb(255, 252, 251)|30px|0px|16px|500|0px": "button.burger",
+  "rgba(0, 0, 0, 0)|rgb(255, 252, 251)|30px|0px|32px|400|3px 16px": "a.",
+  "rgba(0, 0, 0, 0)|rgb(255, 252, 251)|30px|0px|22px|400|6px 11px": "a.",
+  "rgb(18, 18, 18)|rgb(255, 252, 251)|0px|0px|16px|500|0px": "a.chip a.win",
+  "rgba(0, 0, 0, 0)|rgb(255, 252, 251)|0px|0px|16px|500|0px": "a. a.pin",
+  "rgb(18, 18, 18)|rgb(255, 252, 251)|30px|0px|16px|500|14px 26px": "a.pill button.pill cls",
+  "rgba(0, 0, 0, 0)|rgb(18, 18, 18)|0px|0px|16px|500|17px 0px": "button.",
+  "rgba(0, 0, 0, 0)|rgb(18, 18, 18)|0px|0px|16px|500|4px 0px": "a.",
+  "rgba(0, 0, 0, 0)|rgb(18, 18, 18)|30px|0px|16px|500|14px 26px": "a.pill line",
+  "rgba(0, 0, 0, 0)|rgb(18, 18, 18)|0px|0px|16px|500|9px 0px": "a.",
+  "rgba(0, 0, 0, 0)|rgb(18, 18, 18)|0px|0px|12px|600|8px 0px": "a.",
+  "rgba(0, 0, 0, 0)|rgb(18, 18, 18)|0px|0px|16px|500|0px": "a.tl"
+ },
+ "H": [
+  [
+   "H1",
+   "159.84px",
+   "Pratham BhowmikPrathamBhowmik"
+  ],
+  [
+   "H2",
+   "60.048px",
+   "Odd ideas, made watchable. Films, puppet"
+  ],
+  [
+   "H2",
+   "139.968px",
+   "ServicesServices"
+  ],
+  [
+   "H3",
+   "36px",
+   "Motion DesignSee the work"
+  ],
+  [
+   "H3",
+   "36px",
+   "Posters & CoversSee the work"
+  ],
+  [
+   "H3",
+   "36px",
+   "AI FilmsSee the work"
+  ],
+  [
+   "H3",
+   "36px",
+   "WebsitesSee the work"
+  ],
+  [
+   "H2",
+   "60.048px",
+   "Newsrooms, channels, causes. Design for "
+  ],
+  [
+   "H2",
+   "139.968px",
+   "PortfolioPortfolio"
+  ],
+  [
+   "H3",
+   "36px",
+   "Behind the Hustle"
+  ],
+  [
+   "H3",
+   "36px",
+   "Chatfishing"
+  ],
+  [
+   "H3",
+   "36px",
+   "The Asura Paradox"
+  ],
+  [
+   "H3",
+   "36px",
+   "Sin Ya Sach"
+  ],
+  [
+   "H3",
+   "36px",
+   "Folklore Files"
+  ],
+  [
+   "H3",
+   "36px",
+   "Bhram Bharti"
+  ],
+  [
+   "H3",
+   "36px",
+   "PopLogic Intro"
+  ],
+  [
+   "H2",
+   "139.968px",
+   "ResultsResults"
+  ],
+  [
+   "H3",
+   "56.16px",
+   "106,287 views on a podcast I opened and "
+  ],
+  [
+   "H3",
+   "56.16px",
+   "Opening montage, trailer and Tic Tac ani"
+  ],
+  [
+   "H2",
+   "139.968px",
+   "Showreel"
+  ],
+  [
+   "H2",
+   "60.048px",
+   "Robots do the repeating. I build MCP ser"
+  ],
+  [
+   "H2",
+   "129.6px",
+   "Let’s makeLet’smakesomething oddsomethin"
+  ],
+  [
+   "H2",
+   "139.968px",
+   "Pratham BhowmikPrathamBhowmik"
+  ],
+  [
+   "H3",
+   "24px",
+   "Get in touch"
+  ],
+  [
+   "H3",
+   "24px",
+   "Navigation"
+  ],
+  [
+   "H3",
+   "24px",
+   "About me"
+  ],
+  [
+   "H2",
+   "135.36px",
+   "Motion design"
+  ]
+ ],
+ "S": [],
+ "U": [],
+ "h1": 1
+}
+
+##### mob fonts 2 colours 5 radii 2 buttons 13 h1 1 []
+{
+ "F": {
+  "\"Instrument Serif\"": "a.logo a. i.ch p.lb span.w r span.w k span.",
+  "\"DM Sans Variable\"": "p. p.sm span. em. span.pill light a.pill small."
+ },
+ "C": {
+  "rgb(255, 252, 251)": "a.logo a. i.ch p. span. h3. em.",
+  "rgba(255, 252, 251, 0.62)": "p.",
+  "rgb(233, 40, 31)": "p.lb span.w r span.lb a span.lb b b. strong. span.",
+  "rgb(18, 18, 18)": "span.w k i.ch span. span.pill light small. h3. span.pill light play",
+  "rgba(18, 18, 18, 0.6)": "p.sm span. p. b. code. p.by"
+ },
+ "R": {
+  "30px": "header.nav button.sun button.burger a. span.pill light a.pill span.pill light play",
+  "50%": "img."
+ },
+ "B": {
+  "rgba(255, 252, 251, 0.15)|rgb(255, 252, 251)|30px|0px|16px|500|0px": "button.sun",
+  "rgba(0, 0, 0, 0)|rgb(255, 252, 251)|0px|0px|25px|400|8px 0px": "a.logo",
+  "rgb(233, 40, 31)|rgb(255, 252, 251)|30px|0px|16px|500|0px": "button.burger",
+  "rgba(0, 0, 0, 0)|rgb(255, 252, 251)|30px|0px|32px|400|3px 16px": "a.",
+  "rgba(0, 0, 0, 0)|rgb(255, 252, 251)|30px|0px|22px|400|6px 11px": "a.",
+  "rgb(18, 18, 18)|rgb(255, 252, 251)|0px|0px|16px|500|0px": "a.chip a.win",
+  "rgba(0, 0, 0, 0)|rgb(255, 252, 251)|0px|0px|16px|500|0px": "a. a.pin",
+  "rgb(18, 18, 18)|rgb(255, 252, 251)|30px|0px|16px|500|14px 26px": "a.pill",
+  "rgba(0, 0, 0, 0)|rgb(18, 18, 18)|0px|0px|16px|500|17px 0px": "button.",
+  "rgba(0, 0, 0, 0)|rgb(18, 18, 18)|0px|0px|16px|500|4px 0px": "a.",
+  "rgba(0, 0, 0, 0)|rgb(18, 18, 18)|30px|0px|16px|500|14px 26px": "a.pill line",
+  "rgba(0, 0, 0, 0)|rgb(18, 18, 18)|0px|0px|16px|500|9px 0px": "a.",
+  "rgba(0, 0, 0, 0)|rgb(18, 18, 18)|0px|0px|12px|600|8px 0px": "a."
+ },
+ "H": [
+  [
+   "H1",
+   "79.95px",
+   "Pratham BhowmikPrathamBhowmik"
+  ],
+  [
+   "H2",
+   "38px",
+   "Odd ideas, made watchable. Films, puppet"
+  ],
+  [
+   "H2",
+   "74.1px",
+   "ServicesServices"
+  ],
+  [
+   "H3",
+   "36px",
+   "Motion DesignSee the work"
+  ],
+  [
+   "H3",
+   "36px",
+   "Posters & CoversSee the work"
+  ],
+  [
+   "H3",
+   "36px",
+   "AI FilmsSee the work"
+  ],
+  [
+   "H3",
+   "36px",
+   "WebsitesSee the work"
+  ],
+  [
+   "H2",
+   "38px",
+   "Newsrooms, channels, causes. Design for "
+  ],
+  [
+   "H2",
+   "74.1px",
+   "PortfolioPortfolio"
+  ],
+  [
+   "H3",
+   "36px",
+   "Behind the Hustle"
+  ],
+  [
+   "H3",
+   "36px",
+   "Chatfishing"
+  ],
+  [
+   "H3",
+   "36px",
+   "The Asura Paradox"
+  ],
+  [
+   "H3",
+   "36px",
+   "Sin Ya Sach"
+  ],
+  [
+   "H3",
+   "36px",
+   "Folklore Files"
+  ],
+  [
+   "H3",
+   "36px",
+   "Bhram Bharti"
+  ],
+  [
+   "H3",
+   "36px",
+   "PopLogic Intro"
+  ],
+  [
+   "H2",
+   "74.1px",
+   "ResultsResults"
+  ],
+  [
+   "H3",
+   "25.74px",
+   "106,287 views on a podcast I opened and "
+  ],
+  [
+   "H3",
+   "25.74px",
+   "Opening montage, trailer and Tic Tac ani"
+  ],
+  [
+   "H2",
+   "66.3px",
+   "Showreel"
+  ],
+  [
+   "H2",
+   "38px",
+   "Robots do the repeating. I build MCP ser"
+  ],
+  [
+   "H2",
+   "60.45px",
+   "Let’s makeLet’smakesomething oddsomethin"
+  ],
+  [
+   "H2",
+   "46.8px",
+   "Pratham BhowmikPrathamBhowmik"
+  ],
+  [
+   "H3",
+   "24px",
+   "Get in touch"
+  ],
+  [
+   "H3",
+   "24px",
+   "Navigation"
+  ],
+  [
+   "H3",
+   "24px",
+   "About me"
+  ]
+ ],
+ "S": [],
+ "U": [],
+ "h1": 1
+}
